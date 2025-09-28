@@ -1,0 +1,31 @@
+.app-container {
+  background-color: #ffc2a0; /* outside container orange */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.simple-todo-container {
+  background-color: #ffffff; /* inside container white */
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  color: #ff8542; /* heading orange */
+  margin-bottom: 30px;
+}
+
+.todos-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
